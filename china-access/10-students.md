@@ -48,7 +48,7 @@
 
 **留学生用回国 VPN 会影响学校网络账号吗？** 不会。线路只是把你的流量送到国内出口，校园网看到的是一条加密连接。多数学校的使用规范只禁止侵权下载和攻击行为，个人访问自己国家的服务不在其列；不确定的话看一眼学校的 acceptable use policy。
 
-**一个账号能和室友合用吗？** 一个账号按档位可以 2 到 64 台设备同时在线（基础 2 台，往上每档翻倍），家人或室友合用在规则允许范围内。但网银这类场景各用各的账号更稳妥，避免同一线路上多人频繁切换触发风控。
+**一个账号能和室友合用吗？** 一个账号按档位可以 2 到 16 台设备同时在线（个人 2 台，往上每档翻倍），家人或室友合用在规则允许范围内。但网银这类场景各用各的账号更稳妥，避免同一线路上多人频繁切换触发风控。
 
 **为什么宿舍里 Hiddify 慢而 AnyConnect 正常？** 多半是校园网限制了 UDP。Hiddify 的 hysteria2 协议基于 UDP，被限速后表现为慢或断；AnyConnect 走 TLS，和访问 HTTPS 网站一样不受影响。
 
@@ -66,4 +66,4 @@
 本文网站版（含繁体与英文）：https://www.leotun.com/zh-CN/guides/students?utm_source=github&utm_content=china-access-10
 
 ---
-由 [雷腾](https://www.leotun.com/zh-CN?utm_source=github&utm_content=china-access-10) 团队整理 · 问题来 [联系页面](https://www.leotun.com/zh-CN/contact?utm_source=github&utm_content=china-access-10)（群、邮件、客服都在上面） · 注册领 30 分钟免费试用，邀请朋友付费，双方各得 15 积分（约基础档 15 天），长期有效
+由 [雷腾](https://www.leotun.com/zh-CN?utm_source=github&utm_content=china-access-10) 团队整理 · 问题来 [联系页面](https://www.leotun.com/zh-CN/contact?utm_source=github&utm_content=china-access-10)（群、邮件、客服都在上面） · 注册领 30 分钟免费试用，邀请朋友付费，双方各得 15 积分（约个人档 15 天），长期有效

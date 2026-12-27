@@ -16,7 +16,7 @@
 
 ## 续费、切档、改密码后要不要重新导入
 
-- **续费、切换档位（个人/家庭/企业）**：不用，原配置继续用。
+- **续费、切换档位（个人/家庭/企业/旗舰）**：不用，原配置继续用。
 - **改密码**：旧配置立刻失效，重新扫码。手机丢了、链接外泄就用这个办法收回。
 - **账号到期**：配置返回 401；续费后不用换配置，重新连接即可。
 - **2026 年 9 月以前导入的**：缺拒绝 IPv6 的规则，海外看国内视频会提示版权限制，删掉重导，见 [03](03-ipv6-and-dns-leak.md)。
@@ -26,4 +26,4 @@
 把三样告诉客服：客户端名字和版本、地区、报错原文或截图。
 
 ---
-由 [雷腾](https://www.leotun.com/zh-CN?utm_source=github&utm_content=troubleshooting-04) 团队整理 · 问题来 [联系页面](https://www.leotun.com/zh-CN/contact?utm_source=github&utm_content=troubleshooting-04)（群、邮件、客服都在上面） · 注册领 30 分钟免费试用，邀请朋友付费，双方各得 15 积分（约基础档 15 天），长期有效
+由 [雷腾](https://www.leotun.com/zh-CN?utm_source=github&utm_content=troubleshooting-04) 团队整理 · 问题来 [联系页面](https://www.leotun.com/zh-CN/contact?utm_source=github&utm_content=troubleshooting-04)（群、邮件、客服都在上面） · 注册领 30 分钟免费试用，邀请朋友付费，双方各得 15 积分（约个人档 15 天），长期有效

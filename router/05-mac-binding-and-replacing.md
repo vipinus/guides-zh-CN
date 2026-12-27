@@ -6,7 +6,7 @@
 
 ## 规则
 
-- 一个账号按档位能绑的台数：基础 1 台、普通 2 台、专业 3 台、精英 4 台、企业 5 台、旗舰 6 台；没绑满时新路由器第一次连上就自动绑定。
+- 一个账号按档位能绑的台数：个人 1 台、家庭 2 台、企业 3 台、旗舰 4 台；没绑满时新路由器第一次连上就自动绑定。
 - 反过来没有限制：同一台路由器可以被多个账号先后使用（家庭成员换账号登录）。
 - 手机、电脑等客户端不受这个限制，它们按同时在线台数计。
 
@@ -22,4 +22,4 @@
 "绑定冲突"多数是绑定台数满了：在「路由」栏目解绑一台不用的，或者升级档位。
 
 ---
-由 [雷腾](https://www.leotun.com/zh-CN?utm_source=github&utm_content=router-05) 团队整理 · 问题来 [联系页面](https://www.leotun.com/zh-CN/contact?utm_source=github&utm_content=router-05)（群、邮件、客服都在上面） · 注册领 30 分钟免费试用，邀请朋友付费，双方各得 15 积分（约基础档 15 天），长期有效
+由 [雷腾](https://www.leotun.com/zh-CN?utm_source=github&utm_content=router-05) 团队整理 · 问题来 [联系页面](https://www.leotun.com/zh-CN/contact?utm_source=github&utm_content=router-05)（群、邮件、客服都在上面） · 注册领 30 分钟免费试用，邀请朋友付费，双方各得 15 积分（约个人档 15 天），长期有效
